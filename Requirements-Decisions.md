@@ -47,3 +47,4 @@
 - Ghi log quyết định vào **Wiki**  
   - `docs/decision-log/2025-req-discussion#2.md` → **Done**
 
+*Source Discussion*: https://github.com/ictu-students-group/main-ai-testops/discussions/2 
