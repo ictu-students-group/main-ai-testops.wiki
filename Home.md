@@ -35,22 +35,8 @@ Trang này là **điểm truy cập trung tâm (single source of truth)** cho **
 
 ---
 
-## 🗣️ 1. Discussion Conclusions
-Ghi nhận **toàn bộ quyết định đã thống nhất**, là đầu vào chính cho yêu cầu phần mềm.
 
-📂 **Documents**
-- 📄 `2025-discussion-1-project-scope.md`
-- 📄 `2025-req-discussion-2.md`
-- 📄 `async-grooming-log.md`
-
-📌 **Liên kết**
-- Output → *Project Vision*
-- Output → *Requirements Specification*
-- Ghi log vào **Decision Log / ADR**
-
----
-
-## 🌐 2. Project Vision Document
+## 🌐 1. Project Vision Document
 Xác định **tầm nhìn tổng thể** của hệ thống.
 
 📄 **Nội dung chính**
@@ -66,7 +52,7 @@ Xác định **tầm nhìn tổng thể** của hệ thống.
 
 ---
 
-## 📋 3. Software Requirements Specification (SRS)
+## 📋 2. Software Requirements Specification (SRS)
 Tài liệu yêu cầu trung tâm của dự án.
 
 📄 **Thành phần**
@@ -80,7 +66,7 @@ Tài liệu yêu cầu trung tâm của dự án.
 
 ---
 
-## 👤 4. Use Case Specification Document
+## 👤 3. Use Case Specification Document
 Mô tả **hành vi hệ thống từ góc nhìn người dùng**.
 
 📄 **Mỗi Use Case bao gồm**
@@ -96,7 +82,7 @@ Mô tả **hành vi hệ thống từ góc nhìn người dùng**.
 
 ---
 
-## ➕ 5. Supplementary Requirements
+## ➕ 4. Supplementary Requirements
 Các yêu cầu **không thể hiện qua use case**.
 
 📄 **Bao gồm**
@@ -112,7 +98,7 @@ Các yêu cầu **không thể hiện qua use case**.
 
 ---
 
-## 📐 6. Requirements Management Plan
+## 📐 5. Requirements Management Plan
 Quy định cách **quản lý vòng đời yêu cầu**.
 
 📄 **Nội dung**
@@ -127,7 +113,7 @@ Quy định cách **quản lý vòng đời yêu cầu**.
 
 ---
 
-## 📖 7. Glossary Document
+## 📖 6. Glossary Document
 Chuẩn hóa **thuật ngữ kỹ thuật & học thuật** trong dự án.
 
 📄 **Mục đích**
@@ -139,7 +125,7 @@ Chuẩn hóa **thuật ngữ kỹ thuật & học thuật** trong dự án.
 
 ---
 
-## 🔗 8. Requirements Traceability
+## 🔗 7. Requirements Traceability
 Đảm bảo **truy vết hai chiều**.
 
 📊 **Truy vết**
