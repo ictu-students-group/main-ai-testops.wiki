@@ -46,6 +46,7 @@ Thu thập yêu cầu từ **stakeholder**, phân tích và **chuyển đổi th
 - Non-Functional Requirements (NFR)
 - Constraints & assumptions
 
+
 🔗 **Đầu ra**
 - Convert → GitHub Issues
 - Update → *SRS / Use Case*
@@ -56,6 +57,7 @@ Thu thập yêu cầu từ **stakeholder**, phân tích và **chuyển đổi th
 ## 3️⃣ 🏗️ Design – System & AI Architecture
 **Mục đích:**  
 Thảo luận & thống nhất **kiến trúc hệ thống** và **mô hình AI**.
+
 
 🔗 **Đầu ra**
 - Architecture Document
@@ -68,9 +70,11 @@ Thảo luận & thống nhất **kiến trúc hệ thống** và **mô hình AI*
 **Mục đích:**  
 Thu thập và thống nhất yêu cầu liên quan đến **dữ liệu**.
 
+
 🔗 **Đầu ra**
 - Dataset Specification
 - Data Pipeline
+- Reproducibility Guide
 
 ---
 
