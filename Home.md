@@ -25,6 +25,7 @@ Trang này là **điểm truy cập trung tâm (single source of truth)** cho **
 | Nhóm tài liệu | Mô tả | Link |
 |--------------|------|------|
 | 🗣️ Discussion Conclusions | Kết luận các phiên thảo luận | [View](https://github.com/ictu-students-group/main-ai-testops/wiki/Discussion-Categories-%E2%80%90-Index)(./requirements/discussions-index.md) |
+| 🌐 Requirements Management Plan (RMP) | Bản kế hoạch quản lý yêu cầu dự án | [View](./requirements/rmp.md) |
 | 🌐 Project Vision | Tầm nhìn, mục tiêu, stakeholder | [View](./requirements/project-vision.md) |
 | 📋 Software Requirements | Yêu cầu chức năng & phi chức năng | [View](./requirements/requirements-specification.md) |
 | 👤 Use Case Specification | Đặc tả use case chi tiết | [View](./requirements/use-case-specification.md) |
